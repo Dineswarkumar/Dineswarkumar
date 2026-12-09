@@ -115,20 +115,21 @@
 ### All Repositories
 
 <!-- ALL-REPOS:START -->
-> All **10** public repositories (auto-synced via GitHub Actions).
+> All **11** public repositories (auto-synced via GitHub Actions).
 
 | Logo | Repository | Description | Stack | Link |
 | :---: | :--- | :--- | :--- | :---: |
-| <img src="./assets/orbit-logo.jpg" width="22" height="22" alt="ORBIT Island" /> | [**Orbit-Island**](https://github.com/Dineswarkumar/Orbit-Island) | Windows 11 Dynamic Island overlay | Rust · Tauri 2 · React · TS | [Open](https://github.com/Dineswarkumar/Orbit-Island) |
+| <img src="./assets/orbit-logo.jpg" width="22" height="22" alt="Orbit-Island" /> | [**Orbit-Island**](https://github.com/Dineswarkumar/Orbit-Island) | Windows 11 Dynamic Island overlay | Rust · Tauri 2 · React · TS | [Open](https://github.com/Dineswarkumar/Orbit-Island) |
 | 🧠 | [**Text-correction-for-Telugu**](https://github.com/Dineswarkumar/Text-correction-for-Telugu) | Telugu & Tenglish transliteration + Seq2Seq LSTM spelling correction | Python · PyTorch · IndicNLP · Streamlit | [Open](https://github.com/Dineswarkumar/Text-correction-for-Telugu) |
 | 🚦 | [**CityFlow-hackathon**](https://github.com/Dineswarkumar/CityFlow-hackathon) | Urban traffic flow & incident analysis | LightGBM · NetworkX · PyDeck | [Open](https://github.com/Dineswarkumar/CityFlow-hackathon) |
-| <img src="https://raw.githubusercontent.com/Dineswarkumar/spam_message_detector/HEAD/assets/logo.png" width="22" height="22" alt="Spam Shield" /> | [**spam_message_detector**](https://github.com/Dineswarkumar/spam_message_detector) | English, Hinglish & Indian-language SMS scam checker | Python · NLP · FastAPI | [Open](https://github.com/Dineswarkumar/spam_message_detector) · [Live](https://spam-message-detector-mk6g.onrender.com/) |
+| <img src="https://raw.githubusercontent.com/Dineswarkumar/spam_message_detector/HEAD/assets/logo.png" width="22" height="22" alt="spam_message_detector" /> | [**spam_message_detector**](https://github.com/Dineswarkumar/spam_message_detector) | English, Hinglish & Indian-language SMS scam checker | Python · NLP · FastAPI | [Open](https://github.com/Dineswarkumar/spam_message_detector) · [Live](https://spam-message-detector-mk6g.onrender.com/) |
 | 🎬 | [**Edit_studio_manager**](https://github.com/Dineswarkumar/Edit_studio_manager) | Local-first media editor & YuNet face-blur tool | FastAPI · OpenCV · ONNX · JS | [Open](https://github.com/Dineswarkumar/Edit_studio_manager) |
-| <img src="https://raw.githubusercontent.com/Dineswarkumar/smart-study-flow-/HEAD/app/public/logo.svg" width="22" height="22" alt="studyzflow" /> | [**smart-study-flow-**](https://github.com/Dineswarkumar/smart-study-flow-) | Timetable, tasks, and study tracker (Web + Android) | React 19 · TS · Capacitor | [Open](https://github.com/Dineswarkumar/smart-study-flow-) · [Live](https://studyzflow.vercel.app/) |
+| <img src="https://raw.githubusercontent.com/Dineswarkumar/smart-study-flow-/HEAD/app/public/logo.svg" width="22" height="22" alt="smart-study-flow-" /> | [**smart-study-flow-**](https://github.com/Dineswarkumar/smart-study-flow-) | Timetable, tasks, and study tracker (Web + Android) | React 19 · TS · Capacitor | [Open](https://github.com/Dineswarkumar/smart-study-flow-) · [Live](https://studyzflow.vercel.app/) |
 | 🏨 | [**Hostel-Management-system-**](https://github.com/Dineswarkumar/Hostel-Management-system-) | Hostel & campus management app for 700+ users | Next.js 14 · TS · Tailwind | [Open](https://github.com/Dineswarkumar/Hostel-Management-system-) · [Live](https://hostel-management-system-ml8f.onrender.com/) |
 | 🌐 | [**portfolio**](https://github.com/Dineswarkumar/portfolio) | Personal developer portfolio | React · TypeScript · Vite | [Open](https://github.com/Dineswarkumar/portfolio) · [Live](https://portfolio-8c5y.onrender.com) |
-| <img src="https://raw.githubusercontent.com/Dineswarkumar/school-management-system/HEAD/logo.jpg" width="22" height="22" alt="School Management" /> | [**school-management-system**](https://github.com/Dineswarkumar/school-management-system) | Student, teacher, and admin portal | PHP · MySQL · HTML/CSS | [Open](https://github.com/Dineswarkumar/school-management-system) |
-| <img src="https://raw.githubusercontent.com/Dineswarkumar/Furry_cart/HEAD/logo%20furrycart.jpg" width="22" height="22" alt="Furry Cart" /> | [**Furry_cart**](https://github.com/Dineswarkumar/Furry_cart) | Pet store web app with auth and cart | PHP · MySQL · JS | [Open](https://github.com/Dineswarkumar/Furry_cart) |
+| <img src="https://raw.githubusercontent.com/Dineswarkumar/school-management-system/HEAD/logo.jpg" width="22" height="22" alt="school-management-system" /> | [**school-management-system**](https://github.com/Dineswarkumar/school-management-system) | Student, teacher, and admin portal | PHP · MySQL · HTML/CSS | [Open](https://github.com/Dineswarkumar/school-management-system) |
+| <img src="https://raw.githubusercontent.com/Dineswarkumar/Furry_cart/HEAD/logo%20furrycart.jpg" width="22" height="22" alt="Furry_cart" /> | [**Furry_cart**](https://github.com/Dineswarkumar/Furry_cart) | Pet store web app with auth and cart | PHP · MySQL · JS | [Open](https://github.com/Dineswarkumar/Furry_cart) |
+| <img src="https://raw.githubusercontent.com/Dineswarkumar/profile-preview/HEAD/assets/orbit-logo.jpg" width="22" height="22" alt="profile-preview" /> | [**profile-preview**](https://github.com/Dineswarkumar/profile-preview) | Software & ML project | Python | [Open](https://github.com/Dineswarkumar/profile-preview) |
 <!-- ALL-REPOS:END -->
 
 ---
