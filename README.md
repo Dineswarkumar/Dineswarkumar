@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Minimal AI/ML Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=130&section=header&text=Dineswara%20Kumar&fontSize=36&fontColor=f8fafc&fontAlignY=44&desc=B.Tech%20AI%20%26%20ML%20%E2%80%A2%20IIIT%20Nagpur%20'28&descSize=15&descAlignY=70&descColor=94a3b8" width="100%" alt="Dineswara Kumar Header" />
+<img src="./assets/header.svg" width="100%" alt="Dineswara Kumar Header" />
 
 <br/><br/>
 
