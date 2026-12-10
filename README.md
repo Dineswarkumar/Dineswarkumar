@@ -113,7 +113,7 @@
 ### All Repositories
 
 <!-- ALL-REPOS:START -->
-> All **11** public repositories (auto-synced via GitHub Actions).
+> All **10** public repositories (auto-synced via GitHub Actions).
 
 | Logo | Repository | Description | Stack | Link |
 | :---: | :--- | :--- | :--- | :---: |
@@ -127,7 +127,6 @@
 | 🌐 | [**portfolio**](https://github.com/Dineswarkumar/portfolio) | Personal developer portfolio | React · TypeScript · Vite | [Open](https://github.com/Dineswarkumar/portfolio) · [Live](https://portfolio-8c5y.onrender.com) |
 | <img src="https://raw.githubusercontent.com/Dineswarkumar/school-management-system/HEAD/logo.jpg" width="22" height="22" alt="school-management-system" /> | [**school-management-system**](https://github.com/Dineswarkumar/school-management-system) | Student, teacher, and admin portal | PHP · MySQL · HTML/CSS | [Open](https://github.com/Dineswarkumar/school-management-system) |
 | <img src="https://raw.githubusercontent.com/Dineswarkumar/Furry_cart/HEAD/logo%20furrycart.jpg" width="22" height="22" alt="Furry_cart" /> | [**Furry_cart**](https://github.com/Dineswarkumar/Furry_cart) | Pet store web app with auth and cart | PHP · MySQL · JS | [Open](https://github.com/Dineswarkumar/Furry_cart) |
-| <img src="https://raw.githubusercontent.com/Dineswarkumar/profile-preview/HEAD/assets/orbit-logo.jpg" width="22" height="22" alt="profile-preview" /> | [**profile-preview**](https://github.com/Dineswarkumar/profile-preview) | Software & ML project | Python | [Open](https://github.com/Dineswarkumar/profile-preview) |
 <!-- ALL-REPOS:END -->
 
 ---
