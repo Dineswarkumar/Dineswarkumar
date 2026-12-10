@@ -3,12 +3,6 @@
 <!-- Minimal AI/ML Header Banner -->
 <img src="./assets/header.svg" width="100%" alt="Dineswara Kumar Header" />
 
-<br/><br/>
-
-<img src="https://github.com/Dineswarkumar.png" width="115" height="115" alt="Dineswara Kumar" />
-
-<br/><br/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=B.Tech+AI+%26+ML+%40+IIIT+Nagpur;NLP+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+tools+I+actually+use" alt="Typing SVG" />
 </a>
